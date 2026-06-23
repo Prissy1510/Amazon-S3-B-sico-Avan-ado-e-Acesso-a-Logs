@@ -42,7 +42,6 @@ Laboratório focado em recursos avançados do Amazon S3 para governança e segur
 * **Logs de Acesso Gerados:**
   ![Logs de Auditoria](img/Captura%20de%20Tela%20(1974).png)
 
-* **Arquivo com Versões:**
   ![Arquivo no Bucket](img/Captura%20de%20Tela%20(1979).png)
 
 ---
