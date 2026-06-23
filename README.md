@@ -30,11 +30,6 @@ Laboratório focado em recursos avançados do Amazon S3 para governança e segur
 
 ## 📂 Evidências
 
-## 📂 Evidências
-
-* **Arquitetura:**
-  ![Arquitetura S3](img/Captura%20de%20Tela%20(1962).png)
-
 * **Buckets Criados:**
   ![Lista de Buckets](img/Captura%20de%20Tela%20(1968).png)
 
