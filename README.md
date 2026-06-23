@@ -30,20 +30,25 @@ Laboratório focado em recursos avançados do Amazon S3 para governança e segur
 
 ## 📂 Evidências
 
+## 📂 Evidências
+
+* **Arquitetura:**
+  ![Arquitetura S3](img/Captura%20de%20Tela%20(1962).png)
+
 * **Buckets Criados:**
-  ![Lista de Buckets](img/Captura%20de%20Tela%20(1974).png)
+  ![Lista de Buckets](img/Captura%20de%20Tela%20(1968).png)
 
 * **Versionamento Habilitado:**
-  ![Status do Versionamento](img/Captura%20de%20Tela%20(1976).png)
+  ![Status do Versionamento](img/Captura%20de%20Tela%20(1970).png)
 
 * **Regra de Ciclo de Vida:**
-  ![Regra MoverParaGlacier](img/Captura%20de%20Tela%20(1971).png)
+  ![Regra MoverParaGlacier](img/Captura%20de%20Tela%20(1972).png)
 
 * **Logs de Acesso Gerados:**
-  ![Logs no Bucket](img/Captura%20de%20Tela%20(1972).png)
+  ![Logs de Auditoria](img/Captura%20de%20Tela%20(1974).png)
 
 * **Arquivo com Versões:**
-  ![Conteúdo do Arquivo](img/Captura%20de%20Tela%20(1970).png)
+  ![Arquivo no Bucket](img/Captura%20de%20Tela%20(1979).png)
 
 ---
 
